@@ -1,0 +1,15 @@
+.build/
+**/bin/
+**/obj/
+dist/
+model/
+packages/
+.vs/
+.idea/
+.vscode/
+*.local
+.env
+.env.*
+*.pfx
+*.log
+*.user

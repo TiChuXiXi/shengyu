@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=lf
+*.csproj text eol=lf
+*.xaml text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+*.wav binary
+*.png binary
+*.ico binary
+*.mp4 binary
+*.webp binary
