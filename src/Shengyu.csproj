@@ -7,11 +7,14 @@
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <PlatformTarget>x64</PlatformTarget>
     <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
     <Nullable>enable</Nullable>
     <LangVersion>12</LangVersion>
     <AssemblyName>声屿</AssemblyName>
     <RootNamespace>Shengyu</RootNamespace>
     <Version>1.1.1</Version>
+    <!-- pack.ps1 uses the numeric product version for portable archive names. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <Product>声屿</Product>
     <Description>声屿 · 本地语音输入</Description>
     <ApplicationIcon>Shengyu.ico</ApplicationIcon>
