@@ -4,7 +4,9 @@
 
 **[下载 Windows x64 免安装版](https://github.com/TiChuXiXi/shengyu/releases/latest)**　·　[使用说明](使用说明.txt)　·　[从源码构建](docs/BUILD.md)　·　[版本历史](#版本历史)
 
-![声屿输入设置，支持键盘和鼠标组合、麦克风选择、智能标点与随行声波](docs/设置.png)
+https://github.com/user-attachments/assets/1c437aae-416b-4ab5-bad6-6f4201f2e9d0
+
+[下载 25 秒宣传片 · MP4](https://github.com/TiChuXiXi/shengyu/releases/download/v1.1.1/Shengyu.mp4)　·　片中使用合成语音，输入动画按声屿实际识别的时间呈现。
 
 ## 第一次使用
 
@@ -27,7 +29,9 @@ OpenAI
 ```
 
 <details>
-<summary>查看个人词典和试音对照</summary>
+<summary>查看输入设置、个人词典和试音对照</summary>
+
+![声屿输入设置，支持键盘和鼠标组合、麦克风选择、智能标点与随行声波](docs/设置.png)
 
 ![个人词典与技术专名纠正](docs/个人词典.png)
 
